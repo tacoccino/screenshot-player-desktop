@@ -14,8 +14,8 @@ echo.
 
 :: ── Config — EDIT THESE if your paths differ ──────────────────────────────
 
-:: Qt6 install root, e.g. C:\Qt\6.7.0\msvc2019_64
-set QT_ROOT=C:\Qt\6.7.0\msvc2019_64
+:: Qt6 install root, e.g. C:\Qt\6.10.2\mingw_64
+set QT_ROOT=C:\Qt\6.10.2\mingw_64
 
 :: FFmpeg dev build root (must contain include\ and lib\ folders)
 :: Download from https://github.com/BtbN/FFmpeg-Builds/releases

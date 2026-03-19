@@ -1,0 +1,137 @@
+# ──────────────────────────────────────────────
+#  FrameVault — .gitignore
+#  C++ / Qt6 / CMake / Windows / macOS
+# ──────────────────────────────────────────────
+
+
+# ── Build output ──────────────────────────────
+build/
+out/
+bin/
+lib/
+
+
+# ── CMake ─────────────────────────────────────
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+cmake-build-*/
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+
+# ── Qt generated files ────────────────────────
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qm
+*.pro.user
+*.pro.user.*
+.qmake.stash
+.qmake.cache
+
+
+# ── Visual Studio ─────────────────────────────
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.VC.db
+*.VC.opendb
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.ipdb
+*.iobj
+x64/
+x86/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+
+
+# ── Xcode ─────────────────────────────────────
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+
+
+# ── macOS ─────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+*.app/
+
+
+# ── Windows ───────────────────────────────────
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+
+# ── Compiled binaries & objects ───────────────
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.dylib
+*.so
+*.so.*
+*.exe
+*.out
+
+
+# ── Crash / core dumps ────────────────────────
+*.dmp
+core
+core.*
+
+
+# ── User / IDE settings ───────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.clangd/
+.cache/
+compile_commands.json
+
+
+# ── QSettings local data ──────────────────────
+# (persisted app prefs live in OS-managed locations, not the repo)
+*.ini
+*.conf
+
+
+# ── Screenshots captured during dev/testing ───
+*.png
+*.jpg
+*.jpeg
+
+
+# ── Logs ──────────────────────────────────────
+*.log
